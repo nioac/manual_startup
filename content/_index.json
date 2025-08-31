@@ -1,0 +1,92 @@
+[
+  {
+    "order": 1,
+    "title": "Guia Completo: Da Ideia ao Exit – Passo a Passo para Construir uma Startup de Sucesso",
+    "slug": "01-guia-completo-da-ideia-ao-exit-passo-a-passo-para-construir-uma-startup-de-sucesso",
+    "file": "01-guia-completo-da-ideia-ao-exit-passo-a-passo-para-construir-uma-startup-de-sucesso.md"
+  },
+  {
+    "order": 2,
+    "title": "Ideação e Concepção da Ideia",
+    "slug": "02-ideacao-e-concepcao-da-ideia",
+    "file": "02-ideacao-e-concepcao-da-ideia.md"
+  },
+  {
+    "order": 3,
+    "title": "Validação da Ideia e Pesquisa de Mercado",
+    "slug": "03-validacao-da-ideia-e-pesquisa-de-mercado",
+    "file": "03-validacao-da-ideia-e-pesquisa-de-mercado.md"
+  },
+  {
+    "order": 4,
+    "title": "Montagem do Time e Estrutura Organizacional Inicial",
+    "slug": "04-montagem-do-time-e-estrutura-organizacional-inicial",
+    "file": "04-montagem-do-time-e-estrutura-organizacional-inicial.md"
+  },
+  {
+    "order": 5,
+    "title": "Legalização da Empresa e Aspectos Jurídicos",
+    "slug": "05-legalizacao-da-empresa-e-aspectos-juridicos",
+    "file": "05-legalizacao-da-empresa-e-aspectos-juridicos.md"
+  },
+  {
+    "order": 6,
+    "title": "Desenvolvimento de Produto (MVP até Produto Final)",
+    "slug": "06-desenvolvimento-de-produto-mvp-ate-produto-final",
+    "file": "06-desenvolvimento-de-produto-mvp-ate-produto-final.md"
+  },
+  {
+    "order": 7,
+    "title": "Estratégia de Entrada no Mercado (Go-to-Market) e Lançamento",
+    "slug": "07-estrategia-de-entrada-no-mercado-go-to-market-e-lancamento",
+    "file": "07-estrategia-de-entrada-no-mercado-go-to-market-e-lancamento.md"
+  },
+  {
+    "order": 8,
+    "title": "Estruturação Financeira e Controles Econômicos",
+    "slug": "08-estruturacao-financeira-e-controles-economicos",
+    "file": "08-estruturacao-financeira-e-controles-economicos.md"
+  },
+  {
+    "order": 9,
+    "title": "Captação de Investimentos e Relacionamento com Investidores",
+    "slug": "09-captacao-de-investimentos-e-relacionamento-com-investidores",
+    "file": "09-captacao-de-investimentos-e-relacionamento-com-investidores.md"
+  },
+  {
+    "order": 10,
+    "title": "Governança e Gestão Interna",
+    "slug": "10-governanca-e-gestao-interna",
+    "file": "10-governanca-e-gestao-interna.md"
+  },
+  {
+    "order": 11,
+    "title": "Estratégias de Crescimento e Escalabilidade",
+    "slug": "11-estrategias-de-crescimento-e-escalabilidade",
+    "file": "11-estrategias-de-crescimento-e-escalabilidade.md"
+  },
+  {
+    "order": 12,
+    "title": "Monitoramento de Métricas e Ajustes Contínuos",
+    "slug": "12-monitoramento-de-metricas-e-ajustes-continuos",
+    "file": "12-monitoramento-de-metricas-e-ajustes-continuos.md"
+  },
+  {
+    "order": 13,
+    "title": "Internacionalização (Expansão Global)",
+    "slug": "13-internacionalizacao-expansao-global",
+    "file": "13-internacionalizacao-expansao-global.md"
+  },
+  {
+    "order": 14,
+    "title": "Exit – Preparação para Venda ou IPO da Startup",
+    "slug": "14-exit-preparacao-para-venda-ou-ipo-da-startup",
+    "file": "14-exit-preparacao-para-venda-ou-ipo-da-startup.md"
+  },
+  {
+    "order": 15,
+    "title": "Conclusão",
+    "slug": "15-conclusao",
+    "file": "15-conclusao.md"
+  }
+]
